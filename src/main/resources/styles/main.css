@@ -1,0 +1,128 @@
+/*--------------------------------------
+  GLOBAL
+--------------------------------------*/
+* {
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/*--------------------------------------
+  MENU STYLES
+--------------------------------------*/
+.menu-title {
+    -fx-text-fill: linear-gradient(#ff8c00, #ff0080);
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+}
+
+.menu-button {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.7), 8, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.menu-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.5);
+}
+
+/*--------------------------------------
+  PLAY VIEW STYLES
+--------------------------------------*/
+.play-root {
+    -fx-background-color: transparent; /* để video/gradient hiện ra */
+}
+
+.play-title {
+    -fx-text-fill: linear-gradient(#ffe259, #ffa751);
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+}
+
+.moves-label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+/*--------------------------------------
+  BOARD GRID STYLES
+--------------------------------------*/
+.board-pane {
+    /* cho các ô sát nhau hơn */
+    -fx-hgap: 12;
+    -fx-vgap: 12;
+}
+
+/*--------------------------------------
+  CARD (TILE) STYLES
+--------------------------------------*/
+.card-container {
+    -fx-alignment: center;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 2);
+}
+
+.card-face-bg {
+    -fx-fill: #e0e0e0;
+}
+
+.card-label {
+    -fx-font-size: 28px;
+    -fx-text-fill: #444;
+}
+
+.card-face-bg.card-revealed-bg {
+    -fx-fill: #fffae5;
+}
+
+/*--------------------------------------
+  BUTTON-BASED CARD (fallback nếu dùng .card-button)
+--------------------------------------*/
+.card-button {
+    -fx-background-color: linear-gradient(
+            from 0% 0% to 100% 100%,
+            #ffffff 0%,
+            #e0e0e0 100%
+    );
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #ccc;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 2);
+    -fx-font-size: 28px;
+    -fx-text-fill: #444;
+    -fx-cursor: hand;
+    -fx-min-width: 60px;
+    -fx-min-height: 60px;
+}
+
+.card-button:hover {
+    -fx-background-color: linear-gradient(
+            from 0% 0% to 100% 100%,
+            #f9f9f9 0%,
+            #d0d0d0 100%
+    );
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 8, 0, 0, 4);
+    -fx-translate-y: -3;
+}
+
+.card-revealed {
+    -fx-background-color: #fffae5;
+    -fx-text-fill: #333;
+    -fx-border-color: #b58900;
+}
+
+/*--------------------------------------
+  SETTINGS GRID STYLES
+--------------------------------------*/
+.settings-root {
+    -fx-background-color: transparent;
+}
+
+.settings-grid Label {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+}
